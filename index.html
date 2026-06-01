@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Rafael Omori - Creative Designer especializado em Brand Identity, UI/UX, Design Editorial e Motion Graphics.">
+    <meta name="keywords" content="Rafael Omori, Designer, Portfólio, UI/UX, Branding, Identidade Visual, Design Editorial, Motion Design, Freelancer">
+    <meta name="author" content="Rafael Omori">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Rafael Omori | Creative Designer">
+    <meta property="og:description" content="Explore o universo visual e interativo de Rafael Omori. Projetos de Branding, UI/UX e Direção de Arte de alta fidelidade.">
+    <meta property="og:image" content="assets/hero-bg.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Rafael Omori | Creative Designer">
+    <meta property="twitter:description" content="Explore o universo visual e interativo de Rafael Omori. Projetos de Branding, UI/UX e Direção de Arte de alta fidelidade.">
+    <meta property="twitter:image" content="assets/hero-bg.png">
+
+    <title>Rafael Omori | Creative Designer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@500;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dark-theme">
+    
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- Soft Animated Background Orbs -->
+    <div class="bg-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="main-header blur-backdrop">
+        <div class="header-container">
+            <a href="#" class="logo-link cursor-hover" aria-label="Voltar ao início">
+                <span class="logo-text">R<span>.</span>O<span>.</span></span>
+            </a>
+            
+            <nav class="nav-bar" aria-label="Menu principal">
+                <ul class="nav-list">
+                    <li><a href="#works" class="nav-link cursor-hover">Trabalhos</a></li>
+                    <li><a href="#about" class="nav-link cursor-hover">Sobre</a></li>
+                    <li><a href="#playground" class="nav-link cursor-hover">Playground</a></li>
+                    <li><a href="#contact" class="nav-link cursor-hover">Contato</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button id="themeToggle" class="theme-toggle cursor-hover" aria-label="Alternar tema escuro/claro">
+                    <i data-lucide="moon" class="theme-icon-dark"></i>
+                    <i data-lucide="sun" class="theme-icon-light"></i>
+                </button>
+                <a href="#contact" class="cta-button btn-glass cursor-hover">
+                    <span>Vamos criar?</span>
+                </a>
+            </div>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-nav-toggle cursor-hover" aria-label="Abrir menu" aria-controls="primary-navigation" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-tagline scroll-reveal">
+                        <span class="tagline-dot"></span>
+                        <span class="tagline-text">Design & Brand Experience</span>
+                    </div>
+                    
+                    <h1 class="hero-title scroll-reveal">
+                        Design que <span class="text-gradient">conecta</span>,<br>
+                        estética que <span class="text-outline">inspira</span>.
+                    </h1>
+                    
+                    <p class="hero-desc scroll-reveal">
+                        Olá, sou Rafael Omori. Crio identidades de marca envolventes, interfaces digitais refinadas e experiências interativas memoráveis que elevam produtos e encantam pessoas.
+                    </p>
+                    
+                    <div class="hero-cta scroll-reveal">
+                        <a href="#works" class="btn-primary cursor-hover">
+                            <span>Ver Trabalhos</span>
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+                        <a href="#about" class="btn-secondary cursor-hover">Conhecer Filosofia</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual scroll-reveal">
+                    <!-- Glassmorphic Designer Interactive Card -->
+                    <div class="interactive-card cursor-hover" id="heroCard">
+                        <div class="card-glow"></div>
+                        <div class="card-inner">
+                            <div class="card-header">
+                                <div class="dots">
+                                    <span class="dot-red"></span>
+                                    <span class="dot-yellow"></span>
+                                    <span class="dot-green"></span>
+                                </div>
+                                <span class="card-title-text">rafael_omori.design</span>
+                            </div>
+                            <div class="card-body">
+                                <img src="assets/hero-bg.png" alt="Abstract Background Gradient Design" class="card-bg-img">
+                                <div class="card-overlay-content">
+                                    <span class="card-tag">CREATIVITY</span>
+                                    <h3>Ideias ousadas,<br>execução cirúrgica.</h3>
+                                    <p>Clique e arraste este card para sentir a perspectiva.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Decorative Sticker -->
+                    <div class="badge-sticker scroll-reveal" id="badgeSticker">
+                        <svg viewBox="0 0 100 100" width="120" height="120">
+                            <path id="circlePath" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" fill="transparent" />
+                            <text class="sticker-text">
+                                <textPath xlink:href="#circlePath">
+                                    • DESIGN CONCEITUAL • ESTÉTICA PREMIUM 
+                                </textPath>
+                            </text>
+                        </svg>
+                        <div class="sticker-center">
+                            <i data-lucide="star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div class="scroll-indicator">
+                <a href="#works" aria-label="Rolar para os trabalhos" class="cursor-hover">
+                    <span class="mouse-icon">
+                        <span class="mouse-wheel"></span>
+                    </span>
+                    <span class="scroll-text">Descobrir Mais</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Selected Works Section -->
+        <section class="works-section" id="works">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-tag scroll-reveal">Portfolio</div>
+                    <h2 class="section-title scroll-reveal">Trabalhos Selecionados</h2>
+                    <p class="section-desc scroll-reveal">Uma curadoria de projetos onde estratégia, design e tecnologia convergem para criar impacto memorável.</p>
+                </div>
+
+                <!-- Filter Navigation -->
+                <div class="filter-wrapper scroll-reveal">
+                    <div class="filter-container">
+                        <button class="filter-btn active cursor-hover" data-filter="all">Todos</button>
+                        <button class="filter-btn cursor-hover" data-filter="branding">Branding</button>
+                        <button class="filter-btn cursor-hover" data-filter="uiux">UI/UX Design</button>
+                        <button class="filter-btn cursor-hover" data-filter="editorial">Editorial / Web</button>
+                        <button class="filter-btn cursor-hover" data-filter="motion">Motion Poster</button>
+                    </div>
+                </div>
+
+                <!-- Works Grid -->
+                <div class="works-grid scroll-reveal">
+                    
+                    <!-- Card 1: Branding -->
+                    <div class="work-card cursor-hover" data-category="branding">
+                        <div class="work-img-wrapper">
+                            <img src="assets/project1.png" alt="AURA Branding Concept" class="work-img" loading="lazy">
+                            <div class="work-overlay">
+                                <span class="work-view-btn">
+                                    <span>Ver Detalhes</span>
+                                    <i data-lucide="arrow-up-right"></i>
+                                </span>
+                            </div>
+                            <span class="work-tag">Identidade Visual</span>
+                        </div>
+                        <div class="work-info">
+                            <div class="work-meta">
+                                <span class="work-client">Aura Cosmetics</span>
+                                <span class="work-year">2026</span>
+                            </div>
+                            <h3 class="work-title">AURA – Cosmética Consciente e Minimalista</h3>
+                            <p class="work-desc">Direção de arte e branding completo que traduz pureza, luxo e sustentabilidade através de embalagens e tom de voz elegantes.</p>
+                            <div class="work-tools">
+                                <span>Logo Design</span>
+                                <span>Design de Embalagem</span>
+                                <span>Visual Guideline</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: UI/UX -->
+                    <div class="work-card cursor-hover" data-category="uiux">
+                        <div class="work-img-wrapper">
+                            <img src="assets/project2.png" alt="AETERNA UI/UX Showcase" class="work-img" loading="lazy">
+                            <div class="work-overlay">
+                                <span class="work-view-btn">
+                                    <span>Ver Detalhes</span>
+                                    <i data-lucide="arrow-up-right"></i>
+                                </span>
+                            </div>
+                            <span class="work-tag">UI/UX Design</span>
+                        </div>
+                        <div class="work-info">
+                            <div class="work-meta">
+                                <span class="work-client">Aeterna Timepieces</span>
+                                <span class="work-year">2026</span>
+                            </div>
+                            <h3 class="work-title">AETERNA – E-commerce de Alta Relojoaria</h3>
+                            <p class="work-desc">Experiência mobile premium de ponta a ponta com navegação tátil e design ultra-limpo focado na imersão e exclusividade dos relógios.</p>
+                            <div class="work-tools">
+                                <span>Figma</span>
+                                <span>Prototipagem</span>
+                                <span>Micro-interações</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Editorial / Web -->
+                    <div class="work-card cursor-hover" data-category="editorial">
+                        <div class="work-img-wrapper">
+                            <img src="assets/project3.png" alt="AXIS Web Design" class="work-img" loading="lazy">
+                            <div class="work-overlay">
+                                <span class="work-view-btn">
+                                    <span>Ver Detalhes</span>
+                                    <i data-lucide="arrow-up-right"></i>
+                                </span>
+                            </div>
+                            <span class="work-tag">Design Editorial & Web</span>
+                        </div>
+                        <div class="work-info">
+                            <div class="work-meta">
+                                <span class="work-client">Axis Architecture</span>
+                                <span class="work-year">2025</span>
+                            </div>
+                            <h3 class="work-title">AXIS – Explorations in Brutalism</h3>
+                            <p class="work-desc">Design editorial web que documenta a arquitetura brutalista mundial. Grades tipográficas assimétricas inspiradas em revistas impressas.</p>
+                            <div class="work-tools">
+                                <span>Web Design</span>
+                                <span>Typography System</span>
+                                <span>Grid Layout</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Motion Poster -->
+                    <div class="work-card cursor-hover" data-category="motion">
+                        <div class="work-img-wrapper">
+                            <img src="assets/project4.png" alt="MOTION Poster Artwork" class="work-img" loading="lazy">
+                            <div class="work-overlay">
+                                <span class="work-view-btn">
+                                    <span>Ver Detalhes</span>
+                                    <i data-lucide="arrow-up-right"></i>
+                                </span>
+                            </div>
+                            <span class="work-tag">Motion Graphics</span>
+                        </div>
+                        <div class="work-info">
+                            <div class="work-meta">
+                                <span class="work-client">Personal Artwork</span>
+                                <span class="work-year">2026</span>
+                            </div>
+                            <h3 class="work-title">MOTION – Tipografia Líquida de Cromo</h3>
+                            <p class="work-desc">Direção de arte em pôster conceitual explorando texturas metálicas, reflexos hiper-realistas e curvas fluidas no espaço 3D.</p>
+                            <div class="work-tools">
+                                <span>Spline 3D</span>
+                                <span>Direção de Arte</span>
+                                <span>Texturização</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <div class="container about-container">
+                <div class="about-visual scroll-reveal">
+                    <div class="avatar-frame">
+                        <div class="avatar-glow"></div>
+                        <img src="assets/avatar.png" alt="Rafael Omori Portrait" class="avatar-img">
+                    </div>
+                </div>
+
+                <div class="about-content scroll-reveal">
+                    <div class="section-tag">Sobre Mim</div>
+                    <h2 class="section-title">Design que equilibra estética & inteligência.</h2>
+                    <p class="about-text-lead">
+                        Acredito que um design excelente não é apenas bonito de se ver, mas incrivelmente intuitivo de se navegar e estratégico para os negócios.
+                    </p>
+                    <p class="about-text-body">
+                        Com mais de 5 anos desenhando no espaço digital, ajudo marcas emergentes e consolidadas a traduzirem suas ideias em conceitos visuais magnéticos. Minha abordagem une a solidez da metodologia de design clássica com a fluidez e interatividade da web moderna.
+                    </p>
+
+                    <!-- Counter Stats -->
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="5">0</span>
+                            <span class="stat-label">Anos de Experiência</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="40">0</span>
+                            <span class="stat-label">Projetos Entregues</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="100">0</span>
+                            <span class="stat-label">% Satisfação</span>
+                        </div>
+                    </div>
+
+                    <!-- Skills Pills -->
+                    <div class="skills-wrapper">
+                        <h3>Minhas Especialidades:</h3>
+                        <div class="skills-container">
+                            <span class="skill-pill">Visual Identity</span>
+                            <span class="skill-pill">UI/UX Design</span>
+                            <span class="skill-pill">Web Design</span>
+                            <span class="skill-pill">Art Direction</span>
+                            <span class="skill-pill">Figma Pro</span>
+                            <span class="skill-pill">3D Mockups</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Design Playground Section (The WOW Feature) -->
+        <section class="playground-section" id="playground">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-tag scroll-reveal">Playground</div>
+                    <h2 class="section-title scroll-reveal">Espaço Interativo</h2>
+                    <p class="section-desc scroll-reveal">Como designer, acredito que a diversão faz parte do processo. Customize este espaço em tempo real e crie seu próprio visual.</p>
+                </div>
+
+                <!-- Customizer Tools & Interactive Canvas -->
+                <div class="playground-grid scroll-reveal">
+                    
+                    <!-- Sidebar Controls -->
+                    <div class="playground-controls blur-backdrop">
+                        <h3 class="controls-title">Controles Visuais</h3>
+                        
+                        <div class="control-group">
+                            <label for="accentColor">Cor de Destaque:</label>
+                            <div class="color-picker-group">
+                                <button class="color-btn active cursor-hover" style="background-color: var(--color-neon-violet);" data-color="rgba(110, 68, 255, 1)"></button>
+                                <button class="color-btn cursor-hover" style="background-color: var(--color-neon-pink);" data-color="rgba(255, 68, 157, 1)"></button>
+                                <button class="color-btn cursor-hover" style="background-color: var(--color-neon-blue);" data-color="rgba(0, 240, 255, 1)"></button>
+                                <button class="color-btn cursor-hover" style="background-color: var(--color-accent-amber);" data-color="rgba(255, 184, 0, 1)"></button>
+                            </div>
+                        </div>
+
+                        <div class="control-group">
+                            <label for="blurSlider">Intensidade do Blur Glass:</label>
+                            <input type="range" id="blurSlider" min="0" max="40" value="16" class="range-slider cursor-hover">
+                            <div class="slider-value"><span id="blurVal">16</span>px</div>
+                        </div>
+
+                        <div class="control-group">
+                            <label>Background Interativo:</label>
+                            <button id="toggleBgAnim" class="btn-toggle cursor-hover">
+                                <span>Pausar Orbes</span>
+                                <i data-lucide="pause"></i>
+                            </button>
+                        </div>
+                        
+                        <div class="control-hint">
+                            <i data-lucide="info"></i>
+                            <span>Arraste os adesivos (stickers) e os cartões à direita para reorganizar o espaço!</span>
+                        </div>
+                    </div>
+
+                    <!-- Canvas Space -->
+                    <div class="playground-canvas" id="canvasArea">
+                        <div class="canvas-bg-grid"></div>
+
+                        <!-- Draggable glass card -->
+                        <div class="draggable-item glass-card-drag" style="top: 15%; left: 10%;">
+                            <div class="drag-header">
+                                <div class="drag-dots"><span></span><span></span></div>
+                                <span class="drag-title">Design Philosophy</span>
+                            </div>
+                            <div class="drag-content">
+                                <p>"Less is only more when more is too much."</p>
+                                <span class="quote-author">– Dieter Rams</span>
+                            </div>
+                        </div>
+
+                        <!-- Sticker 1 -->
+                        <div class="draggable-item sticker-drag text-sticker" style="top: 55%; left: 15%; background: var(--gradient-neon-violet);">
+                            <span>100% CREATIVE</span>
+                        </div>
+
+                        <!-- Sticker 2 -->
+                        <div class="draggable-item sticker-drag outline-sticker" style="top: 20%; left: 60%;">
+                            <span>PLAY WITH US</span>
+                        </div>
+
+                        <!-- Sticker 3 -->
+                        <div class="draggable-item sticker-drag badge-emoji-sticker" style="top: 60%; left: 65%;">
+                            <i data-lucide="smile"></i>
+                            <span>HELLO WORLD</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="container contact-container">
+                
+                <div class="contact-info scroll-reveal">
+                    <div class="section-tag">Contato</div>
+                    <h2 class="section-title">Tem um projeto em mente? Vamos conversar.</h2>
+                    <p class="contact-lead">
+                        Estou disponível para novos projetos de design, consultoria estratégica de marca e parcerias criativas.
+                    </p>
+
+                    <div class="email-copy-card blur-backdrop cursor-hover" id="emailCopyBtn" title="Clique para copiar o email">
+                        <div class="email-icon">
+                            <i data-lucide="mail"></i>
+                        </div>
+                        <div class="email-details">
+                            <span class="email-label">Envie um e-mail direto</span>
+                            <span class="email-address">contato@rafaelomori.design</span>
+                        </div>
+                        <button class="copy-action-btn" aria-label="Copiar endereço de e-mail">
+                            <i data-lucide="copy" class="icon-copy"></i>
+                            <i data-lucide="check" class="icon-check" style="display: none;"></i>
+                        </button>
+                    </div>
+
+                    <div class="social-links">
+                        <span class="social-title">Me encontre nas redes:</span>
+                        <div class="social-buttons">
+                            <a href="#" class="social-btn cursor-hover" aria-label="Behance"><i data-lucide="behance"></i></a>
+                            <a href="#" class="social-btn cursor-hover" aria-label="Dribbble"><i data-lucide="dribbble"></i></a>
+                            <a href="#" class="social-btn cursor-hover" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                            <a href="#" class="social-btn cursor-hover" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper scroll-reveal blur-backdrop">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="formName">Seu Nome</label>
+                                <input type="text" id="formName" name="name" required placeholder="Insira seu nome..." class="cursor-hover">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="formEmail">Seu E-mail</label>
+                                <input type="email" id="formEmail" name="email" required placeholder="exemplo@email.com" class="cursor-hover">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="formService">Serviço Desejado</label>
+                                <select id="formService" name="service" class="cursor-hover">
+                                    <option value="branding">Brand Identity / Branding</option>
+                                    <option value="uiux">UI/UX App Design</option>
+                                    <option value="web">Web Design Editorial</option>
+                                    <option value="other">Outro Projeto Criativo</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="formMessage">Sobre o Projeto</label>
+                                <textarea id="formMessage" name="message" rows="5" required placeholder="Conte-me um pouco sobre o projeto e seus objetivos..." class="cursor-hover"></textarea>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn-submit cursor-hover">
+                            <span>Enviar Mensagem</span>
+                            <i data-lucide="send"></i>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <p class="footer-copy">&copy; <span id="currentYear"></span> Rafael Omori. Feito com paixão e precisão.</p>
+            <p class="footer-tagline">Projetando experiências memoráveis.</p>
+            <a href="#hero" class="back-to-top cursor-hover" aria-label="Voltar para o topo">
+                <span>Voltar ao topo</span>
+                <i data-lucide="arrow-up"></i>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Toast Notifications Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Main Logic Script -->
+    <script src="js/main.js"></script>
+</body>
+</html>
